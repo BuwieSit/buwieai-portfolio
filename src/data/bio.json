@@ -1,0 +1,72 @@
+{
+  "roles": [
+    {
+      "id": "role-it-student",
+      "type": "role",
+      "title": "3rd Year IT Student",
+      "organization": "University",
+      "period": "Current",
+      "description": "Currently pursuing a degree in Information Technology, focusing on modern web architectures and software engineering principles.",
+      "tags": ["Academic", "Student", "IT"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "project-tahak",
+      "type": "project",
+      "title": "TAHAK",
+      "description": "A sophisticated web platform built for high-performance user experiences.",
+      "url": "https://tahak.vercel.app/",
+      "tags": ["React", "Vercel", "Frontend"]
+    },
+    {
+      "id": "project-ibajay",
+      "type": "project",
+      "title": "Ibajay Aklan",
+      "description": "A community-focused web application designed with localized features and responsive UI.",
+      "url": "https://ibajayaklan.vercel.app/",
+      "tags": ["React", "Tailwind", "Community"]
+    },
+    {
+      "id": "project-oasis",
+      "type": "project",
+      "title": "Oasis WebApp",
+      "description": "A feature-rich web application focusing on seamless data interaction and modern aesthetics.",
+      "url": "https://oasis-webapp-p21y.vercel.app/",
+      "tags": ["Fullstack", "React", "Node.js"]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-react",
+      "type": "skill",
+      "title": "React",
+      "description": "Proficient in building interactive user interfaces and managing state with modern React hooks.",
+      "tags": ["Frontend", "Library"]
+    },
+    {
+      "id": "skill-tailwind",
+      "type": "skill",
+      "title": "Tailwind CSS",
+      "description": "Expert in utility-first CSS for rapid, responsive UI development.",
+      "tags": ["Frontend", "Styling"]
+    },
+    {
+      "id": "skill-node",
+      "type": "skill",
+      "title": "Node.js",
+      "description": "Experience in backend development and building scalable server-side applications.",
+      "tags": ["Backend", "Runtime"]
+    }
+  ],
+  "extras": [
+    {
+      "id": "resume-main",
+      "type": "resume",
+      "title": "Professional Resume",
+      "description": "Download my latest resume to see a detailed breakdown of my qualifications and experience.",
+      "url": "/Buhawie_Santos_RESUME.pdf",
+      "tags": ["PDF", "Download", "CV"]
+    }
+  ]
+}
